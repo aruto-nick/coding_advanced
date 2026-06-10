@@ -1,0 +1,245 @@
+@charset "UTF-8";
+/* reset */
+body, h1, h2, h3, h4, h5, h6, p, address,
+ul, ol, li, dl, dt, dd, img, form, table, tr, th, td {
+	margin: 0;
+	padding: 0;
+	border: none;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 100%;
+	text-align: left;
+	list-style-type: none;
+	border-collapse: collapse;
+}
+
+textarea { font-size: 100%; vertical-align:middle;}
+img { border-style: none; display: block; }
+hr { display: none; }
+em{font-style: normal}
+input{line-height:auto;vertical-align:middle;}
+strong.more{color:#c30}
+a{text-decoration: none;}
+
+
+body {
+	font-family:'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','メイリオ',Meiryo,'ＭＳ Ｐゴシック',sans-serif;
+	background-color: #FFEFD5;
+	/* max-width: 1080px; */
+	margin: 0 auto;
+}
+
+* {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.container{
+	background-color: #FFEFD5;
+}
+
+
+/* ヘッダー */
+header{
+	background-color: lightgray;
+	padding-top: 4px;
+}
+
+.sp-nav{
+	display: flex;
+}
+
+.search-text{
+	margin-left: 5px;
+}
+
+.search-button{
+	border-radius: 5px;
+}
+
+.sp-header{
+	display: none ! important;
+}
+
+@media (max-width: 767px){
+
+	.pc-header{
+		display: none ! important;
+	}
+
+	.sp-header{
+		display: block ! important;
+	}
+
+}
+
+
+
+/* スライドショー */
+
+
+.swiper-change {
+	list-style: none;
+	margin-left: auto;
+	margin-right: auto;
+	overflow: hidden;
+	padding: 0;
+	position: relative;
+	z-index: 1;
+	margin-top: 20px;
+}
+.swiper-wrapper {
+    /* サイズ調整 */
+    width: 100%;
+}
+
+.swiper-slide {
+    /* 文字配置調整、背景色設定 */
+	display: flex;
+	align-items: center;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    background-color: #FFEFD5;
+}
+
+.slide{
+	margin: auto auto;
+	margin: 0 auto;
+	width: 100%;
+	height: 90%;
+	object-fit: cover;
+}
+
+
+
+.top-img{
+	margin: 0 auto;
+	width: 500px;
+	height: 350px;
+	object-fit: cover;
+}
+
+
+.mw-80{
+	max-width: 80%;
+	margin: 0 auto;
+}
+
+
+/* コロナ対策について */
+.accordion-button::after{
+	content: none;
+}
+.corona h2{
+	margin-top: 20px;
+}
+
+/* 料理写真と説明 */
+
+.food h4{
+	margin-top: 40px;
+}
+
+.food-sentence{
+	display: flex;
+	justify-content: space-between;
+}
+
+.food-img{
+	width: 50%;
+}
+
+.food-experience{
+	font-size: 1.4vw;
+	padding: 30px;
+	width: 50%;
+}
+
+@media (max-width: 767px){
+
+	.food-sentence{
+		display: grid;		
+	}
+
+	.food-img{
+		width: 100%;
+	}
+
+	.food-experience{
+		font-size: 3.8vw;
+		padding: 30px;
+		width: 100%;
+	}
+
+}
+
+
+/* 店舗情報  */
+.shop{
+	background-color: black;
+	color: white;
+	margin-top: 20px;
+	padding: 20px;
+	display: flex;
+}
+
+.shop-experience{
+	width: 50%;
+}
+
+.shop-img{
+	width: 50%;
+}
+
+@media (max-width: 767px){
+	.shop{
+		display: grid;
+		margin-bottom: 5vw;
+	}
+	.shop-experience{
+		width: 100%;
+	}
+
+	.shop-img{
+		width: 100%;
+	}
+
+	.fs-2{
+		font-size: calc(2.33rem + .9vw)!important;
+	}
+}
+
+/* 店舗一覧 */
+.shop-list-img{
+	border-radius: 50%;
+	width: 100px;
+	height: 100px;
+	margin: 0 auto;
+}
+
+@media (max-width: 767px){
+	.shop-list{
+		display: none;
+	}
+}
+
+
+/* フッター */
+footer{
+	background-color: darkgray;
+	height: 100px;
+}
+
+footer div{
+	display: flex;	
+	justify-content: center;
+}
+
+footer div a{
+	padding: 30px 10px;
+}
+

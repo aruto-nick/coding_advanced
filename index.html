@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サイト制作</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/base.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <!-- <script type="text/javascript" src="js/base.js"></script> -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script> -->
+</head>
+
+<body>
+
+    <header class="pc-header pe-5">
+
+        <nav class="navbar justify-content-between">
+            <a href="#" class="navbar-brand">
+                Casteria
+            </a>
+            
+            <ul class="navbar">
+                <li class="nav-item">
+                    <a href="#" class="nav-link me-3">HOME</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link me-3">Food</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link me-3">Drink</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link me-3">お問い合わせ</a>
+                </li>
+                <li class="nav-item">
+                    <input type="text" placeholder="Search" class="search-text me-3">
+                    <button class="search-button">Search</button>
+                </li>                                                        
+            </ul>
+        </nav>
+        
+
+        
+
+
+    </header>
+
+
+    <header class="sp-header ps-3">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Casteria</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Food</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">Drink</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link disabled" aria-disabled="true">お問い合わせ</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-success text-black" style="border: 0.5px solid black;" type="submit">Search</button>
+                </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+
+    <!-- PC版スライドショー -->
+    <div class="swiper pc-header">
+        <div class="swiper-wrapper" style="height: 550px;">
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/restaurant.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/food.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/food2.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/interior.jpg" class="slide">
+            </div>
+        </div>
+        <!-- ページネーション（任意） -->
+        <div class="swiper-pagination"></div>
+        <!-- ナビゲーションボタン（任意） -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>   
+    
+    
+    <!-- スマホ版スライドショー -->
+    <div class="swiper sp-header">
+        <div class="swiper-wrapper" style="height: 550px;">
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/restaurant.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/food.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/food2.jpg" class="slide">
+            </div>
+            <div class="swiper-slide" style="display: flex;">
+                <img src="img/interior.jpg" class="slide">
+            </div>
+        </div>
+        <!-- ページネーション（任意） -->
+        <div class="swiper-pagination"></div>
+        <!-- ナビゲーションボタン（任意） -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+
+
+    <div class="px-0">
+
+        <div class="mw-80">
+            <!-- コロナ対策について -->
+            <div class="corona">
+                <h1 class="fs-2">新型コロナウイルスに対する取り組みの最新情報をご案内</h1>
+
+
+                <div class="accordion" id="accordionExample">
+                    <div>
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-2 text-black" style="background-color: #ffc7af;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                <i class="bi bi-square-fill"></i>衛生面に関して
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse ps-4" data-bs-parent="#accordionExample">
+                            <ul>
+                                <li class="mt-3">・マスクを着用しての接客</li>
+                                <li class="mt-3">・出勤前の検温の徹底</li>
+                                <li class="mt-3">・レジカウンターやドリンク受け渡し口等への飛沫防止ガードの設置</li>
+                                <li class="mt-3">・より頻度の高い手洗いの励行</li>
+                                <li class="mt-3">・テーブルにお客様用の消毒用アルコールの設置</li>
+                                <li class="mt-3">・従業員間の距離確保のため、休憩や研修時の客席利用</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-2 text-black" style="background-color: #ffc7af;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
+                                <i class="bi bi-square-fill"></i>お客様へのご協力のお願い
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse ps-4" data-bs-parent="#accordionExample">
+                            <ul>
+                                <li class="mt-3">・店内では、飲食時以外のマスクの着用をお願いいたします</li>
+                                <li class="mt-3">・入店時の手指の消毒にご協力ください</li>
+                                <li class="mt-3">・レジに並ぶ際、目安を示すフロアステッカーに沿った列間隔の確保にご協力ください</li>
+                                <li class="mt-3">・多数でお越しの際は、お1人がまとめてご注文願います（混雑時に入場制限をする場合がございます）</li>
+                                <li class="mt-3">・発熱や体調不良の際はご入店をお控えください</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-2 text-black" style="background-color: #ffc7af;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+                                <i class="bi bi-square-fill"></i>サービスに関して
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse ps-4" data-bs-parent="#accordionExample">
+                            <ul>
+                                <li class="mt-3">・直接お渡しする商品の提供、金銭授受時にグローブの着用</li>
+                                <li class="mt-3">・ドリンクやフードのサンプリング中止</li>
+                                <li class="mt-3">・地域活動・イベントの中止</li>
+                                <li class="mt-3">・混雑時間帯の客席の譲り合いへのご協力お願いの実施</li>
+                                <li class="mt-3">・店内設置しているミルク、はちみつ、パウダー類の一時引き下げ</li>
+                                <li class="mt-3">・混雑状況に応じたドライブスルーサービスの一時休止や店内客席利用の制限</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- 料理写真と説明 -->
+            <div class="food">
+                <div class="appear">
+                    <h4 class="fs-4">Signatute Food</h4>
+                    <div class="food-sentence">
+                        <img src="img/food.jpg" class="food-img">
+                        <p class="food-experience" >
+                            サーモンは刺身やカルパッチョで食べるのが美味しいですが、リッチな気分になれるサーモンステーキがおすすめです。サーモンの美味しさを引き立てる2種のソースも絶品です！
+                        </p>
+                    </div>
+                </div>
+
+                <div class="appear">
+                    <h4 class="fs-4">Our Coffee</h4>
+                    <div class="food-sentence">
+                        <img src="img/barista.jpg" class="food-img">
+                        <p class="food-experience" >
+                            当店のコーヒー豆は厳選して世界中から買い付けています。そして、そのコーヒー豆のおいしさを最大限に引き出すために自社のロースタリーで焙煎しています。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="appear">
+                    <h4 class="fs-4">Our Food</h4>
+                    <div class="food-sentence">
+                        <img src="img/food3.jpg" class="food-img">
+                        <p class="food-experience" >
+                            当店は何よりまずは衛生管理に気をつけています。「安全・安心」をお届けするために日々継続的な努力を惜しみません。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 店舗情報 -->
+            <div class="shop appear">
+                <div class="shop-experience">
+                    <h2 class="fs-2">Address</h2>
+                    <p>
+                        681 xxxx Drive, xxxx xxxx #01 - 06 000000
+                    </p>
+                    <p>
+                        Opening Hours
+                    </p>
+                    <h2 class="fs-2">Mondays - Friday: 10am - 9pm</h2>
+                    <p>
+                        Saturdays, Sundays & Public Holidays: 9am - 9pm
+                    </p>
+                </div>
+                <img src="img/barista.jpg" class="shop-img">
+            </div>
+
+            <!-- 店舗一覧 -->
+            <div class="shop-list">
+                <h3 class="fs-3 text-center">店舗一覧</h3>
+                <div class="d-flex">
+                    <div style="width: 25%;">
+                        <img src="img/restaurant2.jpg" class="shop-list-img">
+                        <p class="text-center"><i class="bi bi-geo-alt-fill"></i>東京都渋谷区xxxxx xxxxx</p>
+                    </div>
+                    <div style="width: 25%;">
+                        <img src="img/restaurant3.jpg" class="shop-list-img">
+                        <p class="text-center"><i class="bi bi-geo-alt-fill"></i>千葉県松戸市xxxxx xxxxx</p>
+                    </div>
+                    <div style="width: 25%;">
+                        <img src="img/restaurant4.jpg" class="shop-list-img">
+                        <p class="text-center"><i class="bi bi-geo-alt-fill"></i>神奈川県横浜市xxxxx xxxxx</p>
+                    </div>
+                    <div style="width: 25%;">
+                        <img src="img/restaurant5.jpg" class="shop-list-img">
+                        <p class="text-center"><i class="bi bi-geo-alt-fill"></i>埼玉県川越市xxxxx xxxxx</p>
+                    </div>
+                </div>
+            </div>           
+        </div>
+ 
+
+
+    </div>
+     
+    
+    <footer>
+        <div>
+            <a>プライバシーポリシー</a>
+            <a>お問合せ</a>
+            <a>運営会社</a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script type="text/javascript" src="js/base.js"></script>
+</body>
+</html>
